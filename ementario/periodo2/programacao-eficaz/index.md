@@ -47,11 +47,10 @@ Ao final da disciplina, o aluno será capaz de:
 
 # Bibliografia Básica
 
-1. VALENTE, M.T. Engenharia de Software Moderna: Princípios e Práticas para Desenvolvimento de Software com Produtividade. Publicação Independente. 1.a edição. Belo Horizonte, 2020. Disponível em <https://engsoftmoderna.info/>, Acesso em 20 jun 2024.
-1. THOMAS, D. HUNT, A. The Pragmatic Programmer: Your Journey to Mastery. 2.a ed. Addison-Wesley Professional, 2019.
+1. GRINBERG, M. Flask web development: developing web applications with Python. 1.a edição. O’Reilly, 2014.
+1. DELAMARO, M. Introdução ao teste de software. Publicação Independente. 2.a edição. Rio de Janeiro, 2016.
 
 # Bibliografia Complementar
 
-1.  MARTIN, ROBERT C. Clean Code: A Handbook of Agile Software Craftsmanship 2008. 1.a ed. Pearson.
-1.  MCCONNEL, S. Code Complete: A Practical Handbook of Software Construction. 2.a ed. Microsoft Press, 2004.
+1.  HOQUE, S. Full-stack React projects: learn MERN stack development by building modern web apps using MongoDB, Express, Reack, and Node.js. 2.a edição. Packt publishing, 2020.
 1.  K.BECK., Test Driven Development: By example, Addison-Wesley Professional, 2002
